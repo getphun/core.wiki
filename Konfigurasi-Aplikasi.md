@@ -43,7 +43,7 @@ Versi aplikasi, untuk sementara nilai dari properti ini tidak digunakan, hanya u
 Adalah hostname default website. Nilai ini harus ada dan hanya hostname saja tanpa akhiran `/` dan tanpa awalah `http(s)://`.
 
 **_gates**  
-Adalah semua gates yang dikenali aplikasi beserta rules nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi gates](konfigurasi-aplikasi-gate).
+Adalah semua gates yang dikenali aplikasi beserta rules nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi gates](Konfigurasi-Gate).
 
 **_routes**  
-Adalah semua routes yang dikenali aplikasi beserta rules dan handler nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi routs](konfigurasi-aplikasi-router).
+Adalah semua routes yang dikenali aplikasi beserta rules dan handler nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi routs](Konfigurasi-Router).
