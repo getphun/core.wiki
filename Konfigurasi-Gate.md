@@ -44,7 +44,7 @@ return [
 
 Property `path` adalah wajib, sementara property `host` bersifat optional. Jika property `host` tidak diisi, maka semua host akan dianggap cocok.
 
-Jika dalam property `host` terdapat teks `HOST`, maka nilai tersebut akan diubah secara otomatis menjadi nilai yang sama dengan property `host` pada [konfigurasi aplikasi](konfigurasi-aplikasi).
+Jika dalam property `host` terdapat teks `HOST`, maka nilai tersebut akan diubah secara otomatis menjadi nilai yang sama dengan property `host` pada [konfigurasi aplikasi](Konfigurasi-Aplikasi).
 
 Melihat contoh pendaftaran gate di atas, maka bisa ditarik kesimpulan seperti berikut:
 
