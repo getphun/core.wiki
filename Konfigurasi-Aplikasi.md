@@ -1,4 +1,4 @@
-Semua konfigurasi global aplikasi disimpan di file `etc/config.php`. File ini diharapkan mengembalikan data dengan type `array` dengan minimal konfigurasi seperti di bawah:
+Semua konfigurasi global aplikasi disimpan di file `etc/config.php`. File ini diharapkan mengembalikan data dengan type `array` dengan minimal konfigurasi seperti di bawah. Masing-masing module mungkin membutuhkan konfigurasi-konfigurasi tambahan di file ini.
 
 ```php
 <?php
