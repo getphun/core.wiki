@@ -33,6 +33,9 @@ Adalah tempat penyimpanan cache file.
 **./etc/log**
 Adalah tempat penyimpanan semua log.
 
+**./etc/.env**  
+File tempat menyimpan ENVIRONMENT aplikasi. Jika isi file ini adalah `development`, maka semua error pada source-code akan ditampilkan ke browser dan cache tidak digunakan. Selain itu, semua pesan error akan dihilangkan, dan jika cache ada, maka cache akan digunakan.
+
 **./etc/config.php**  
 Adalah [konfigurasi global aplikasi](Konfigurasi-Aplikasi).
 
