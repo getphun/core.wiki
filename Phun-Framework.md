@@ -14,3 +14,4 @@ Adalah framework sederhana yang mengedepankan kecepatan dan modular.
    1. [Request](service-request)
    1. [Response](service-response)
    1. [Router](service-router)
+1. [Fungsi Global](fungsi-global)
