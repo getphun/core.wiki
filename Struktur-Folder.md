@@ -34,7 +34,7 @@ Adalah tempat penyimpanan cache file.
 Adalah tempat penyimpanan semua log.
 
 **./etc/config.php**  
-Adalah [konfigurasi global aplikasi](konfigurasi-aplikasi).
+Adalah [konfigurasi global aplikasi](Konfigurasi-Aplikasi).
 
 **./modules**  
 Semua module disimpan di folder ini. Anak dari folder `module` hanya boleh folder yang adalah nama modul.
@@ -67,13 +67,13 @@ Adalah file konfigurasi module `core`.
 Adalah framework Phun bootstrap.
 
 **./theme**  
-Semua template website akan disimpan di sini. Nama template harus sama dengan nama [gate](konfigurasi-aplikasi-gate) yang sedang aktif.
+Semua template website akan disimpan di sini. Nama template harus sama dengan nama [gate](Konfigurasi-Gate) yang sedang aktif.
 
 **./theme/site**  
-Adalah folder tempat pemnyimpanan semua file-file theme untuk request dari [gate](konfigurasi-aplikasi-gate) `site`.
+Adalah folder tempat pemnyimpanan semua file-file theme untuk request dari [gate](Konfigurasi-Gate) `site`.
 
 **./theme/site/static**  
-Adalah folder tempat penyimpanan semua file aset ( js, css, gambar ) untuk semua request dari [gate](konfigurasi-aplikasi-gate) `site`.
+Adalah folder tempat penyimpanan semua file aset ( js, css, gambar ) untuk semua request dari [gate](Konfigurasi-Gate) `site`.
 
 **./theme/site/index.phtml**  
 Semua file template yang adalah file php harus disimpan dengan ekstensi `.phtml`.
