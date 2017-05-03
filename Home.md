@@ -2,10 +2,10 @@
 
 Adalah framework sederhana yang mengedepankan kecepatan dan modular.
 
-1. [Struktur Folder](struktur-folder)
-1. [Konfigurasi Aplikasi](konfigurasi-aplikasi)
-   1. [Router] [.](konfigurasi-aplikasi-router)
-   1. [Gate](konfigurasi-aplikasi-gate)
+1. [Struktur Folder](Struktur-Folder)
+1. [Konfigurasi Aplikasi](Konfigurasi-Aplikasi)
+   1. [Router] [.](Konfigurasi-Router)
+   1. [Gate](Konfigurasi-Gate)
    1. [Kontroller] [.](kontroller)
    1. [View] [.](view)
 1. [Struktur Modul] [.](struktur-modul)
