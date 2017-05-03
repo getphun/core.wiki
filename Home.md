@@ -11,6 +11,7 @@ Adalah framework sederhana yang mengedepankan kecepatan dan modular.
 1. [Struktur Modul] [.](struktur-modul)
    1. [Konfigurasi Module] [.](konfigurasi-modul)
 1. [Service] [.](service)
+   1. [Param] [.](service-param)
    1. [Request] [.](service-request)
    1. [Response] [.](service-response)
    1. [Router] [.](service-router)
