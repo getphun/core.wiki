@@ -5,7 +5,7 @@ Adalah framework sederhana yang mengedepankan kecepatan dan modular.
 1. [Struktur Folder](struktur-folder)
 1. [Konfigurasi Aplikasi](konfigurasi-aplikasi)
    1. [Router] [.](konfigurasi-aplikasi-router)
-   1. [Gate] [.](konfigurasi-aplikasi-gate)
+   1. [Gate](konfigurasi-aplikasi-gate)
    1. [Kontroller] [.](kontroller)
    1. [View] [.](view)
 1. [Struktur Modul] [.](struktur-modul)
