@@ -21,13 +21,3 @@ Service ini akan menyimpan dan mencari cache file dari `./etc/cache`. Beberapa m
  * @param string $name Nama cache
  */
 ```
-
-## exists($name)
-
-```php
-/**
- * Cek jika cache ada.
- * @param string $name Name cache
- * @return boolean true jika ada false jika tidak ada
- */
-```
