@@ -9,7 +9,7 @@ Adalah framework sederhana yang mengedepankan kecepatan dan modular.
    1. [Kontroller] [.](kontroller)
 1. [Struktur Modul](Struktur-Modul)
    1. [Konfigurasi Module](Konfigurasi-Modul)
-1. [Service] [.](Service)
+1. [Service](Service)
    1. [Config] [.](Service-Config)
    1. [Param] [.](Service-Param)
    1. [Request] [.](Service-Request)
