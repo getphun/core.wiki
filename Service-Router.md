@@ -2,11 +2,11 @@ Adalah service yang berhubungan dengan router. Service ini bisa dipanggil dari k
 
 Property dan method yang terdaftar di router ini adalah:
 
-## gate Array
+## $gate Array
 
 Daftar informasi gate yang sedang aktif pada request ini.
 
-## route Array
+## $route Array
 
 Daftar informasi route yang sedang aktif pada request ini.
 
