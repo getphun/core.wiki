@@ -17,5 +17,5 @@ Adalah framework sederhana yang mengedepankan kecepatan dan modular.
    1. [Param](Service-Param)
    1. [Request](Service-Request)
    1. [Response](Service-Response)
-   1. [Router] [.](Service-Router)
+   1. [Router](Service-Router)
 1. [Fungsi Global](Fungsi-Global)
