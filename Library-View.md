@@ -4,6 +4,17 @@ Semua service bisa dipanggil dari library View dengan perintah yang sama ketika 
 
 Selain itu, View juga memiliki beberapa method yang bisa dipanggil dari template:
 
+## asset($file)
+
+```php
+/**
+ * Menggenerasi url ke static file theme. Static file theme adalah semua file
+ *     yang berada di folder `./theme/[gate]/static`.
+ * @param string $file relative path ke file dari folder static tanpa awalan `/`.
+ * @return relative path ke static file.
+ */
+```
+
 ## partial($view[, $params=[]])
 
 ```php
@@ -14,13 +25,3 @@ Selain itu, View juga memiliki beberapa method yang bisa dipanggil dari template
  * @param array $params Tambahan data yang akan dikirim ke view.
  */
 ```
-
-## static($file)
-
-```php
-/**
- * Menggenerasi url ke static file theme. Static file theme adalah semua file
- *     yang berada di folder `./theme/[gate]/static`.
- * @param string $file relative path ke file dari folder static tanpa awalan `/`.
- * @return relative path ke static file.
- */
