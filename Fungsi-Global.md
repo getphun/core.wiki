@@ -10,7 +10,7 @@ $n = null;
 $o = 1;
 $p = 2;
 
-$result = alt($l, $m, $n); // $result == 1
+$result = alt($l, $m, $n, $o, $p); // $result == 1
 ```
 
 `deb([$arg[,$arg1,...]])`  
