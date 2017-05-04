@@ -16,6 +16,12 @@ return [
         'etc'           => ['install', 'remove'],
         '.htaccess'     => ['install', 'remove'],
     ],
+
+    '__dependencies' => [
+        'core',
+        'lib-mysql',
+        'lib-formatter'
+    ],
     
     '_services' => [
         'param'     => 'Core\\Library\\Param',
@@ -52,6 +58,9 @@ Git repository modul.
 Daftar semua file milik modul ini dan rule nya. Key dari array ini adalah path ke file nya relative ke basepath aplikasi. Value dari array nya rule kapan file-file ini digunakan dengan type array. Type rule yang dikenali sampai saat ini adalah `install`, `update`, dan `remove`. File dengan rule `install` akan diikutkan pada saat prosese instalasi module, rule `update` akan ikut terupdate ketika modul di update, dan rule `remove` menentukan jika file/folder tersebut akan ikut dihapus ketika modul dihapus.
 
 Jika key dari array adalah folder, semua isi file akan menggunakan rule yang sama dengan folder nya. Jika suatu file memiliki rule `['install']` saja, maka ketika modul dihapus, file tersebut akan tetap ada di aplikasi.
+
+**__dependencies**  
+Adalah daftar modul lain yang dibutuhkan modul ini agar bisa berjalan dengan baik. Pada dasarnya, semua module akan membutuhkan module `core`.
 
 **_services**  
 Adalah daftar service yang akan didaftarkan pada aplikasi dimana key array adalah nama service yang akan didaftarkan, dan nilainya adalah class yang akan di panggil ketika service dipanggil. Seperti contoh di atas, service `param` bisa dipanggil dari controller dengan perintah `$this->param`.
