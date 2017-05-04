@@ -8,7 +8,7 @@ Adalah framework sederhana yang mengedepankan kecepatan dan modular.
    1. [Gate](Konfigurasi-Gate)
    1. [Kontroller] [.](kontroller)
    1. [View] [.](view)
-1. [Struktur Modul] [.](struktur-modul)
+1. [Struktur Modul](Struktur-Modul)
    1. [Konfigurasi Module] [.](konfigurasi-modul)
 1. [Service] [.](service)
    1. [Param] [.](service-param)
