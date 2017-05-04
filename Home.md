@@ -6,7 +6,7 @@ Adalah framework sederhana yang mengedepankan kecepatan dan modular.
 1. [Konfigurasi Aplikasi](Konfigurasi-Aplikasi)
    1. [Router](Konfigurasi-Router)
    1. [Gate](Konfigurasi-Gate)
-   1. [Kontroller] [.](kontroller)
+   1. [Kontroller](Kontroler)
 1. [Struktur Modul](Struktur-Modul)
    1. [Konfigurasi Module](Konfigurasi-Modul)
 1. [Service](Service)
