@@ -4,36 +4,41 @@ Contoh di bawah adalah contoh pendaftaran route di file `./etc/config.php`:
 
 ```php
 <?php
+// ./etc/config.php
 
 return [
-    'admin' => [
-        '404' => [
-            'handler' => 'AdminHome::notFound'
+    'name' => 'Phun',
+    ...
+    '_routes' => [
+        'admin' => [
+            '404' => [
+                'handler' => 'AdminHome::notFound'
+            ],
+            'adminHome' => [
+                'rule' => '/',
+                'handler' => 'AdminHome::index'
+            ],
+            'adminUser' => [
+                'rule' => '/user',
+                'handler' => 'AdminUser::index'
+            ]
         ],
-        'adminHome' => [
-            'rule' => '/',
-            'handler' => 'AdminHome::index'
-        ],
-        'adminUser' => [
-            'rule' => '/user',
-            'handler' => 'AdminUser::index'
-        ]
-    ],
-    'site' => [
-        '404' => [
-            'handler' => 'SiteHome::notFound'
-        ],
-        'siteHome' => [
-            'rule' => '/',
-            'handler' => 'SiteHome::index'
-        ],
-        'sitePageSingle' => [
-            'rule' => '/page/:slug',
-            'handler' => 'SitePage::single'
-        ],
-        'sitePages' => [
-            'rule' => '/page',
-            'handler' => 'SitePage::index'
+        'site' => [
+            '404' => [
+                'handler' => 'SiteHome::notFound'
+            ],
+            'siteHome' => [
+                'rule' => '/',
+                'handler' => 'SiteHome::index'
+            ],
+            'sitePageSingle' => [
+                'rule' => '/page/:slug',
+                'handler' => 'SitePage::single'
+            ],
+            'sitePages' => [
+                'rule' => '/page',
+                'handler' => 'SitePage::index'
+            ]
         ]
     ]
 ];
