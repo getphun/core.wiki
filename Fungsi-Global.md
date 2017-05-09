@@ -24,10 +24,18 @@ $l = get_from_somewhere_else();
 deb($l);
 ```
 
+## hs($str)
+
+Shorthand untuk `htmlspecialchars($str, ENT_QUOTES)`.
+
 ## is_dev()
 
 Shorthand untuk `ENVIRONMENT === 'development'`. Mengecek jika environment aplikasi adalah `development`. Nilai pengembalian fungsi ini selalu sama dengan isi dari file `./etc/.env`.
 
-## hs($str)
+## is_indexed_array($arr)
 
-Shorthand untuk `htmlspecialchars($str, ENT_QUOTES)`.
+Mengecek jika suatu array adalah indexed array.
+
+## module_exists($name)
+
+Mengecek jika folder suatu modul ada di folder `./modules`.
