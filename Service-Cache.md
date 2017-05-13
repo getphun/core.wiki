@@ -15,6 +15,7 @@ Mengambil nilai suatu cache
 ## remove($name)
 
 Menghapus cache berdasarkan nama
+
 ```php
 /**
  * @param string $name Nama cache
@@ -23,9 +24,10 @@ Menghapus cache berdasarkan nama
 
 ## save($name, $content, $expiration)
 
+Menyimpan atau mengupdate cache yang sudah ada.
+
 ```php
 /**
- * Menyimpan atau mengupdate cache yang sudah ada.
  * @param string $name Nama cache
  * @param mixed $content Data cache, konten akan di `serialize`.
  * @param integer $expiration Total waktu cache disimpan dalam satuan detik.
