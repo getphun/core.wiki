@@ -4,18 +4,19 @@ Service ini akan menyimpan dan mencari cache file dari `./etc/cache`. Beberapa m
 
 ## get($name)
 
+Mengambil nilai suatu cache
+
 ```php
 /**
- * Mengambil nilai suatu cache
  * @param string $name Nama cache
  */
 ```
 
 ## remove($name)
 
+Menghapus cache berdasarkan nama
 ```php
-/** 
- * Menghapus cache berdasarkan nama
+/**
  * @param string $name Nama cache
  */
 ```
