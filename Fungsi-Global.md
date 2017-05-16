@@ -24,6 +24,10 @@ $l = get_from_somewhere_else();
 deb($l);
 ```
 
+## group_by_prop($arr, $prop)
+
+Fungsi yang mengelompokan masing-masing anggota array kedalam suatu kelompok yang sama sesuai dengan suatu properti array. Fungsi ini akan mengembalikan anggota array dalam format `object`.
+
 ## hs($str)
 
 Shorthand untuk `htmlspecialchars($str, ENT_QUOTES)`.
