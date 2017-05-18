@@ -1,5 +1,14 @@
 Framework ini memiliki beberapa fungsi global yang adalah miliki modul `core`. Fungsi-fungsi ini didefinisikan di file `./modules/core/helper/devel.php`.
 
+1. [alt](#altargarg1)
+1. [deb](#debargarg1)
+1. [group_by_prop](#group_by_proparr-prop)
+1. [hs](#hsstr)
+1. [is_dev](#is_dev)
+1. [is_indexed_array](#is_indexed_arrayarr)
+1. [module_exists](#module_existsname)
+1. [object_replace](#object_replaceorigin-new)
+
 ## alt([$arg[,$arg1,...]])
 
 Mengambil nilai yang bukan *falsy* dari semua argument yang diberikan secara berurutan.
@@ -43,3 +52,7 @@ Mengecek jika suatu array adalah indexed array.
 ## module_exists($name)
 
 Mengecek jika folder suatu modul ada di folder `./modules`.
+
+## object_replace($origin, $new)
+
+Mengubah atau menambah nilai properti object `$origin` dengan properti dari `$new`. Fungsi ini hampir sama dengan fungsi `array_replace` dengan data sumber object.
