@@ -10,6 +10,10 @@ Request method yang sedang terjadi. Nilai yang dikembalikan sesuai dengan `$_SER
 
 URI request yang sedang tarjadi dengan penghilangan URL Query.
 
+## $url String
+
+Full URL request yang sedang terjadi.
+
 ## get($name, $def=null)
 
 Mengambil request paremeter secara berurutan dari `$_GET`, `$_POST`, dan `$_FILES`. Jika semuanya null, maka nilai `$def` akan dikembalikan.
