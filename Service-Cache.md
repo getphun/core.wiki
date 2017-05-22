@@ -6,6 +6,7 @@ Service ini akan menyimpan dan mencari cache file dari `./etc/cache`. Beberapa m
 1. [remove](#removename)
 1. [save](#savename-content-expiration)
 1. [total](#total)
+1. [truncate](#truncate)
 
 ## get($name)
 
@@ -48,3 +49,7 @@ Mengambil jumlah cache yang tersimpan
  * @return integer total cache
  */
 ```
+
+## truncate()
+
+Menghapus semua cache yang ada. Fungsi ini tidak memiliki parameter, dan pun tidak mengembalikan nilai apa-apa.
