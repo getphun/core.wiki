@@ -2,6 +2,11 @@ Service yang menangani semua urusan dengan cache. Service ini bisa diakses dari 
 
 Service ini akan menyimpan dan mencari cache file dari `./etc/cache`. Beberapa method yang ada di service cache adalah:
 
+1. [get](#getname)
+1. [remove](#removename)
+1. [save](#savename-content-expiration)
+1. [total](#total)
+
 ## get($name)
 
 Mengambil nilai suatu cache
@@ -31,5 +36,15 @@ Menyimpan atau mengupdate cache yang sudah ada.
  * @param string $name Nama cache
  * @param mixed $content Data cache, konten akan di `serialize`.
  * @param integer $expiration Total waktu cache disimpan dalam satuan detik.
+ */
+```
+
+## total()
+
+Mengambil jumlah cache yang tersimpan
+
+```php
+/**
+ * @return integer total cache
  */
 ```
