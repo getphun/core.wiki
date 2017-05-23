@@ -2,6 +2,18 @@ Adalah service yang menyediakan data-data request. Service ini bisa diakses dari
 
 Beberapa property dan method yang terdefinisi di service ini adalah:
 
+1. [$method](#method-string)
+1. [$uri](#uri-string)
+1. [$url](#url-string)
+1. [get](#getname-defnull)
+1. [getcookie](#getcookiename-defnull)
+1. [getfile](#getfilename)
+1. [getip](#getip)
+1. [getpost](#getpostname-defnull)
+1. [getquery](#getqueryname-defnull)
+1. [getserver](#getservername-defnull)
+1. [isajax](#isajax)
+
 ## $method String
 
 Request method yang sedang terjadi. Nilai yang dikembalikan sesuai dengan `$_SERVER['REQUEST_METHOD']`.
@@ -25,6 +37,17 @@ Mengambil nilai cookie yang terdaftar, atau sama dengan nilai `$_COOKIE[$name]`.
 ## getFile($name)
 
 Mengambil file yang di-upload user, atau sama dengan `$_FILES[$name]`.
+
+## getIP()
+
+Berusaha mengambil IP user dari http header. Data diambil dari header berikut secara berurutan:
+
+1. HTTP_CLIENT_IP
+1. HTTP_X_FORWARDED_FOR
+1. HTTP_X_FORWARDED
+1. HTTP_FORWARDED_FOR
+1. HTTP_FORWARDED
+1. REMOTE_ADDR
 
 ## getPost($name, $def=null)
 
