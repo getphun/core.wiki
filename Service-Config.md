@@ -12,3 +12,19 @@ class HomeController extends Controller
     }
 }
 ```
+
+Sampai saat ini, service ini hanya memiliki satu method yaitu `set`:
+
+## set($arg0, $arg1[, ...])
+
+Fungsi ini akan mengubah/menambah data config dengan argument terakhir fungsi ini adalah nilai, dan sisanya adalah array key.
+
+```php
+// di salah satu controller
+
+// mengubah nilai config
+$this->config->set('host', 'website.com');
+
+// mengubah nilai host untuk gates site
+$this->config->set('_gates', 'site', 'host', 'website.com');
+```
