@@ -6,13 +6,13 @@ Beberapa property dan method yang terdefinisi di service ini adalah:
 1. [$uri](#uri-string)
 1. [$url](#url-string)
 1. [get](#getname-defnull)
-1. [getcookie](#getcookiename-defnull)
-1. [getfile](#getfilename)
-1. [getip](#getip)
-1. [getpost](#getpostname-defnull)
-1. [getquery](#getqueryname-defnull)
-1. [getserver](#getservername-defnull)
-1. [isajax](#isajax)
+1. [getCookie](#getcookiename-defnull)
+1. [getFile](#getfilename)
+1. [getIP](#getip)
+1. [getPost](#getpostname-defnull)
+1. [getQuery](#getqueryname-defnull)
+1. [getServer](#getservername-defnull)
+1. [isAjax](#isajax)
 
 ## $method String
 
