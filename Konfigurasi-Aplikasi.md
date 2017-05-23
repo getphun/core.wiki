@@ -1,4 +1,4 @@
-Semua konfigurasi global aplikasi disimpan di file `etc/config.php`. File ini diharapkan mengembalikan data dengan type `array` dengan minimal konfigurasi seperti di bawah. Masing-masing module mungkin membutuhkan konfigurasi-konfigurasi tambahan di file ini.
+Semua konfigurasi global aplikasi disimpan di file `etc/config.php`. File ini diharapkan mengembalikan data dengan type `array` dengan minimal konfigurasi seperti di bawah. Masing-masing modul mungkin membutuhkan konfigurasi-konfigurasi tambahan di file ini.
 
 ```php
 <?php
@@ -13,6 +13,7 @@ return [
     'name' => 'Phun',
     'version' => '0.0.1',
     'host' => 'cms.phu',
+    'timezone' => 'Asia/Jakarta',
     '_gates' => [
         'site' => [
             'host' => 'HOST',
@@ -33,17 +34,20 @@ return [
 ];
 ```
 
-**name**  
+## name
 Adalah nama aplikasi, nilai dari property ini akan digunakan di berbagai kebutuhan.
 
-**version**  
+## version
 Versi aplikasi, untuk sementara nilai dari properti ini tidak digunakan, hanya untuk kebutuhan developer saja.
 
-**host**  
+## host
 Adalah hostname default website. Nilai ini harus ada dan hanya hostname saja tanpa akhiran `/` dan tanpa awalah `http(s)://`.
 
-**_gates**  
+## timezone
+Adalah timezone yang akan digunakan pada aplikasi.
+
+## _gates
 Adalah semua gates yang dikenali aplikasi beserta rules nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi gates](Konfigurasi-Gate).
 
-**_routes**  
-Adalah semua routes yang dikenali aplikasi beserta rules dan handler nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi routs](Konfigurasi-Router).
+## _routes
+Adalah semua routes yang dikenali aplikasi beserta rules dan handler nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi route](Konfigurasi-Router).
