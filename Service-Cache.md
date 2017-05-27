@@ -18,6 +18,10 @@ Mengambil nilai suatu cache
  */
 ```
 
+## getOutputName()
+
+Mengambil nama output cache dari request yang sedang berlangsung.
+
 ## remove($name)
 
 Menghapus cache berdasarkan nama
@@ -37,6 +41,17 @@ Menyimpan atau mengupdate cache yang sudah ada.
  * @param string $name Nama cache
  * @param mixed $content Data cache, konten akan di `serialize`.
  * @param integer $expiration Total waktu cache disimpan dalam satuan detik.
+ */
+```
+
+## save_output($res, $expiration)
+
+Menset cache untuk response yang sedang berlangsung. Fungsi ini akan menggunakan fungsi getOutputName() untuk menggenerasi nama cache.
+
+```php
+/**
+ * @param array $res response yang memiliki property `headers` dan `content`.
+ * @param integer $expiration Total lamanya cache akan disimpan dalam satuan detik.
  */
 ```
 
