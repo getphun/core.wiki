@@ -3,8 +3,10 @@ Service yang menangani semua urusan dengan cache. Service ini bisa diakses dari 
 Service ini akan menyimpan dan mencari cache file dari `./etc/cache`. Beberapa method yang ada di service cache adalah:
 
 1. [get](#getname)
+1. [getOutputName](#getoutputname)
 1. [remove](#removename)
 1. [save](#savename-content-expiration)
+1. [save_output](#save_outputres-expiration)
 1. [total](#total)
 1. [truncate](#truncate)
 
