@@ -14,12 +14,15 @@ return [
     'version' => '0.0.1',
     'host' => 'cms.phu',
     'timezone' => 'Asia/Jakarta',
+    'install' => '2017-06-31 13:07:00',
+
     '_gates' => [
         'site' => [
             'host' => 'HOST',
             'path' => '/'
         ]
     ],
+
     '_routes' => [
         'site' => [
             '404' => [
@@ -45,6 +48,10 @@ Adalah hostname default website. Nilai ini harus ada dan hanya hostname saja tan
 
 ## timezone
 Adalah timezone yang akan digunakan pada aplikasi.
+
+## install
+
+Adalah timestamp kapan aplikasi ini mulai beroperasi, mungkin akan dibutuhkan dalam berbagai operasi. Format yang digunakan adalah `Y-m-d H:i:s` jika menggunakan fungsi `date` PHP.
 
 ## _gates
 Adalah semua gates yang dikenali aplikasi beserta rules nya. Lebih lengkap tentang konfigurasi ini ada di [konfigurasi gates](Konfigurasi-Gate).
