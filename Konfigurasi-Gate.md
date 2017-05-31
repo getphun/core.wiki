@@ -1,8 +1,8 @@
 Gate adalah ketentuan pertama darimana user datang. Template yang digunakan pada masing-masing request juga secara otomatis diambil dari nama gate. Dalam suatu website, ada kemungkinan beberapa gate seperti site, admin, api, microsite, dan lain-lain.
 
-Masing-masing gate biasanya dibedakan berdasarkan domain, atau path. Contoh, gate `admin` menggunakan prefix path `/admin` sehingga semua request yang awalan path nya adalah `/admin` akan dianggap gate `admin`, dan akan menggunakan template dari folder `./theme/admin` dan jika halaman tidak ditemukan, maka akan menggunakan handler dari router gate `admin/404`. Contoh kedua adalah gate microsite dengan menggunakan hostname `:micro.HOST` sehingga semua request dengan hostname seperti `something.hostname.com` akan dianggap gate microsite.
+Masing-masing gate biasanya dibedakan berdasarkan domain, atau path. Contoh, gate `admin` menggunakan prefix path `/admin` sehingga semua request yang awalan path-nya adalah `/admin` akan dianggap gate `admin`, dan akan menggunakan template dari folder `./theme/admin`. Jika halaman tidak ditemukan, maka akan menggunakan handler dari router gate `admin/404`. Contoh kedua adalah gate microsite dengan menggunakan hostname `:micro.HOST` sehingga semua request dengan hostname seperti `something.hostname.com` akan dianggap gate microsite.
 
-Semua gate pada sebuah aplikasi ditentukan di file `./etc/config.php`. Filter yang dikenali gate adalah domain dan prefix path.
+Semua gates pada sebuah aplikasi ditentukan di file `./etc/config.php`. Filter yang dikenali gate adalah domain dan prefix path.
 
 Masing-masing gate akan di proses dari yang paling pertama didaftarkan. Dan jika suatu gate berhasil ditemukan, gate yang lain tidak akan di proses.
 
@@ -42,7 +42,7 @@ return [
 ];
 ```
 
-Property `path` adalah wajib, sementara property `host` bersifat optional. Jika property `host` tidak diisi, maka semua host akan dianggap cocok.
+Property `path` adalah wajib, sementara property `host` bersifat optional. Jika property `host` tidak diisi, maka semua host akan dianggap cocok. Walaupun properti `host` optional, sangat disarankan mengisi properti ini agar generasi sitemap menggunakan absolute URL.
 
 Jika dalam property `host` terdapat teks `HOST`, maka nilai tersebut akan diubah secara otomatis menjadi nilai yang sama dengan property `host` pada [konfigurasi aplikasi](Konfigurasi-Aplikasi).
 
