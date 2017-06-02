@@ -2,6 +2,14 @@ Adalah service yang menangani semua hal yang berurusan dengan response. Service 
 
 Beberapa method yang tedaftar di service ini adalah:
 
+1. [addContent](#addcontenttext)
+1. [addCookie](#addcookiename-value-expiration)
+1. [addHeader](#addheadername-content)
+1. [cache](#cachetime)
+1. [redirect](#redirecturl-code302)
+1. [render](#rendergate-view-params)
+1. [send](#sendcontentnull-headers)
+
 ## addContent($text)
 
 Menambahkan konten ke dalam output tanpa mengurangi konten yang sudah ada.
@@ -41,7 +49,7 @@ Cache output. Fungsi ini akan menggenerasi cache untuk request ini, dengan mense
 
 ```php
 /**
- * @param integer time Total lamanya output dicache dalam detik.
+ * @param integer time Total lamanya output dicache dalam satuan detik.
  */
 ```
 
@@ -62,25 +70,23 @@ Render view file dan tambahkan ke content output
 
 ```php
 /**
- * @param string $gate Gate/template yang akan digunakan, template yang akan digunakan 
- *     adalah folder `./theme/[gate]`.
- * @param string $view View yang akan digunakan tanpa extensi `.phtml`. Jangan awali dengan '/'
- *     dan jangan akhiri dengan extensi file.
+ * @param string $gate Gate/template yang akan digunakan.
+ * @param string $view View yang akan digunakan tanpa extensi `.phtml`.
  * @param array $params Data yang akan dikirim ke view.
  */
 ```
 
 ## send($content=null, $headers=[])
 
-Mengirim konten ke user.
+Mengirim konten ke user dan keluar dari aplikasi. Jika nilai `$content` diisi, maka semua nilai yang diset melalui
+setcontent, addContent, atau render akan dihapus.
+
+Jika parameter `$header` diisi, maka semua header dengan nama yang sama sebelumnya akan ditindih, dan digantikan
+dengan nilai baru dari parameter ini.
 
 ```php
 /**
- * @param string $content Konten yang akan di kirim. Jika arg ini di-set, maka nilai
- *    konten yang di-set sebelumnya melalui setContent, addContent, atau render akan
- *    ditindih. Jika nilai ini NULL, maka konten yang sebelumnya di-set akan digunakan.
- * @param array headers Header yang akan dikirim berbarengan dengan konten. Semua header
- *    sebelumnya akan dihilangkan dan digantikan dengan header ini. Jika nilai ini null,
- *    maka header sebelumnya akan digunakan.
+ * @param string $content Konten yang akan di kirim.
+ * @param array headers Header yang akan dikirim berbarengan dengan konten.
  */
 ```
