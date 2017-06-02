@@ -2,6 +2,11 @@ Adalah service yang berhubungan dengan router. Service ini bisa dipanggil dari k
 
 Property dan method yang terdaftar di router ini adalah:
 
+1. [$gate](#gate-array)
+1. [$route](#route-array)
+1. [to](#existsname)
+1. [exists](#toname-args-query)
+
 ## $gate Array
 
 Daftar informasi gate yang sedang aktif pada request ini.
@@ -9,6 +14,17 @@ Daftar informasi gate yang sedang aktif pada request ini.
 ## $route Array
 
 Daftar informasi route yang sedang aktif pada request ini.
+
+## exists($name)
+
+Mencaritahu jika router dengan nama `$name` terdaftar.
+
+```php
+/**
+ * @param string $name Nama router yang akan di cari.
+ * @return boolean true jika ada, false jika tidak ada.
+ */
+```
 
 ## to($name[, $args=[][, $query=[]]])
 
