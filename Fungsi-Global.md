@@ -8,6 +8,7 @@ Framework ini memiliki beberapa fungsi global yang adalah miliki modul `core`. F
 1. [is_indexed_array](#is_indexed_arrayarr)
 1. [module_exists](#module_existsname)
 1. [object_replace](#object_replaceorigin-new)
+1. [prop_as_key](#prop_as_keyarr-prop)
 
 ## alt([$arg[,$arg1,...]])
 
@@ -56,3 +57,7 @@ Mengecek jika folder suatu modul ada di folder `./modules`.
 ## object_replace($origin, $new)
 
 Mengubah atau menambah nilai properti object `$origin` dengan properti dari `$new`. Fungsi ini hampir sama dengan fungsi `array_replace` dengan data sumber object.
+
+## prop_as_key($arr, $prop)
+
+Menjadikan properti array menjadi array key.
