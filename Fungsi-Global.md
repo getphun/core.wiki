@@ -1,6 +1,7 @@
 Framework ini memiliki beberapa fungsi global yang adalah miliki modul `core`. Fungsi-fungsi ini didefinisikan di file `./modules/core/helper/devel.php`.
 
 1. [alt](#altargarg1)
+1. [calculate_pagination](#calculate_pagination)
 1. [deb](#debargarg1)
 1. [group_by_prop](#group_by_proparr-prop)
 1. [hs](#hsstr)
@@ -22,6 +23,33 @@ $o = 1;
 $p = 2;
 
 $result = alt($l, $m, $n, $o, $p); // $result == 1
+```
+
+## calculate_pagination()
+
+Adalah fungsi yang bertugas menghitung dan menggenerasi pagination.
+
+```php
+/**
+ * @param integer $page Adalah halaman sekarang, dimulai dari 1.
+ * @param integer $rpp Adalah total item per halaman.
+ * @param integer $total Adalah total semua item.
+ * @param integer $pts Adalah total pagination link yang akan ditampilkan. Default 10.
+ * @param array $conds Adalah tambahan query string pada link. Default [].
+ * @param string $prev_label adalah label yang akan digunakan untuk tombol prev. Default &#171;.
+ * @param string $next_label adalah label yang akan digunakan untuk tombol next. Default &#187;.
+ * @return array label-link pair
+ */
+
+$pages = calculate_pagination(1, 12, 20);
+deb($pages);
+// Array
+// (
+//     [&#171;] => #
+//     [1] => #
+//     [2] => ?page=2
+//     [&#187;] => ?page=2
+// )
 ```
 
 ## deb([$arg[,$arg1,...]])
