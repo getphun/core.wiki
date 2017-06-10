@@ -5,6 +5,7 @@ Service ini akan menyimpan dan mencari cache file dari `./etc/cache`. Beberapa m
 1. [get](#getname)
 1. [getOutputName](#getoutputname)
 1. [remove](#removename)
+1. [removeOutput](#removeoutputurl)
 1. [save](#savename-content-expiration)
 1. [save_output](#save_outputres-expiration)
 1. [total](#total)
@@ -31,6 +32,16 @@ Menghapus cache berdasarkan nama
 ```php
 /**
  * @param string $name Nama cache
+ */
+```
+
+## removeOutput($url)
+
+Menghapus output cache.
+
+```php
+/**
+ * @param string $url Absolut URL output, termasuk query string jika ada.
  */
 ```
 
