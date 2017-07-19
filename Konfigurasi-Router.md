@@ -33,10 +33,12 @@ return [
             ],
             'sitePageSingle' => [
                 'rule' => '/page/:slug',
+                'priority' => 11,
                 'handler' => 'SitePage::single'
             ],
             'sitePages' => [
                 'rule' => '/page',
+                'priority' => 10,
                 'handler' => 'SitePage::index'
             ]
         ]
@@ -52,12 +54,15 @@ Route dengan nama 404 adalah route yang akan digunakan jika tidak ada route yang
 
 Masing-masing gate membutuhkan dua properti yaitu `rule` dan `handler`.
 
-**rule**  
+## rule
 Properti `rule` berisi struktur path, boleh plain teks atau bersifat variabel jika diawali dengan `:`. Jika pada rule terdapat variable, maka nilai dari variable tersebut akan dikirim ke kontroller dengan nama sesuai dengan pendefinisian di rule. Sebagai contoh pada rule router `sitePageSingle`, nilai dari `:slug` adalah variable dan cocok dengan semua karakter kecuali `/`, dan akan dikirim ke kontroller dengan nama `slug` sehingga bisa diambil dengan perintah `$this->param->slug`.
 
 Jika gate sudah mendefinisikan `path`, maka nilai `path` dari gate akan ditambahkan sebelum rule route. Contohnya, gate admin menggunakan path `/admin`, dan route `adminUser` menggunakan rule `/user`. Request yang cocok dengan route `adminUser` adalah `http://domain.com/admin/user`.
 
-**handler**  
+## handler
 Adalah string yang berisi nama kontroller dan nama action pada kontroller tersebut yang akan dipanggil. Hilangkan suffix `Controller` pada nama kontroller, dan hilangkan suffix `Action` pada nama action. Sebagai contoh, untuk menangani suatu request diserahkan pada kontroller `AdminHomeController` dengan action `indexAction`, maka daftarkan dengan `AdminHome::index`.
 
 Jika menggunakan namespace pada kontroller, maka ikutkan namespace pada handler. Contoh, request yang ditangani oleh kontroller `Core\Controller\AdminController` dengan action `singleAction` akan didaftarkan dengan teks `Core\\Controller\\Admin::single`.
+
+## priority
+Jika pada suatu kondisi route perlu di urutkan secara systematis, maka penambahan property `property` mungkin bisa menjadi solusi. Route dengan priority paling tinggi akan ditest lebih dulu. Nilai standar priority masing-masing route adalah 1.000.000 jika tidak ditentukan di konfigurasi. Route dengan priority yang sama akan diurutkan berdasarkan urutan penulisan di file konfig.
