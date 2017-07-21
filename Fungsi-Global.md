@@ -1,6 +1,7 @@
 Framework ini memiliki beberapa fungsi global yang adalah miliki modul `core`. Fungsi-fungsi ini didefinisikan di file `./modules/core/helper/devel.php`.
 
 1. [alt](#altargarg1)
+1. [autoload_class_existsname](#autoload_class_existsname)
 1. [calculate_pagination](#calculate_pagination)
 1. [deb](#debargarg1)
 1. [group_by_prop](#group_by_proparr-prop)
@@ -23,6 +24,14 @@ $o = 1;
 $p = 2;
 
 $result = alt($l, $m, $n, $o, $p); // $result == 1
+```
+
+## autoload_class_exists($name)
+
+Mengecek jika suatu autoload class terdaftar.
+
+```php
+$exists = autoload_class_exists('User\\Model\\User');
 ```
 
 ## calculate_pagination()
