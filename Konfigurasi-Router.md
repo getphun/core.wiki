@@ -39,6 +39,8 @@ return [
             'sitePages' => [
                 'rule' => '/page',
                 'priority' => 10,
+                'module' => 'site',
+                'method' => 'PUT',
                 'handler' => 'SitePage::index'
             ]
         ]
@@ -65,4 +67,10 @@ Adalah string yang berisi nama kontroller dan nama action pada kontroller terseb
 Jika menggunakan namespace pada kontroller, maka ikutkan namespace pada handler. Contoh, request yang ditangani oleh kontroller `Core\Controller\AdminController` dengan action `singleAction` akan didaftarkan dengan teks `Core\\Controller\\Admin::single`.
 
 ## priority
-Jika pada suatu kondisi route perlu di urutkan secara systematis, maka penambahan property `property` mungkin bisa menjadi solusi. Route dengan priority paling tinggi akan ditest lebih dulu. Nilai standar priority masing-masing route adalah 1.000.000 jika tidak ditentukan di konfigurasi. Route dengan priority yang sama akan diurutkan berdasarkan urutan penulisan di file konfig.
+Jika pada suatu kondisi route perlu di urutkan secara systematis, maka penambahan property `priority` mungkin bisa menjadi solusi. Route dengan priority paling tinggi akan ditest lebih dulu. Nilai standar priority masing-masing route adalah 1.000.000 jika tidak ditentukan di konfigurasi. Route dengan priority yang sama akan diurutkan berdasarkan urutan penulisan di file konfig.
+
+## module
+Adalah filter yang akan mengikutkan route tersebut hanya jika module lain terinstall. Filter ini digunakan jika route akan berfungsi jika module lain ada. Contoh penggunaanya adalah pada module `admin` dan `upload`, dimana module `upload` tidak mendefinisikan router, dan module `admin` mendefinisikan route upload tapi hanya boleh digunakan jika module `upload` juga terinstall.
+
+## method
+Adalah filter request method. Route akan cocok jika request method sama dengan nilai ini. Atau jika nilai property `method` adalah `ANY` atau tidak di-set, maka semua method akan diterima.
